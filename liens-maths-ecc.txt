@@ -1,0 +1,9 @@
+papier de base :
+https://web.archive.org/web/20230621212008/https://crypto.stanford.edu/pbc/notes/elliptic/funcfield.html
+
+expliquations anneaux des fonctions regulières :
+https://chat.mistral.ai/chat/99efd2e4-a8e9-43e5-bd9b-cb75f705947c
+https://fr.wikipedia.org/wiki/Id%C3%A9al
+https://fr.wikipedia.org/wiki/Anneau_quotient
+https://fr.wikipedia.org/wiki/Relation_d%27%C3%A9quivalence#Ensemble_quotient
+https://www.bibmath.net/dico/index.php?action=affiche&quoi=./e/equiv_classe.html

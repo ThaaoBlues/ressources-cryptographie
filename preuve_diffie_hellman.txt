@@ -1,0 +1,16 @@
+(g^a [p] )^b [p] = (g^b [p])^a [p]  comme la structure de groupe assure la assiciativité de la loi de composition interne (a*b)*c = a*(b*c)
+
+g^a = p*k+r g^b= p*k'+r' 
+
+(g_a*g_b) = (p*k+r)*(p*k'+r') = p(pkk'+kr+rk') + r*r'
+d'où (g_a*g_b) [p] = g_a[p] * g_b[p]
+
+de ce fait,
+((g^a)[p])^b = (g^a)[p] * (g^a)[p] * ... = (g^a)*(g^a)... [p] = (g^a)^b [p]
+
+(g^a)^b = (r^b) [p] = g^qqch
+
+surjectivité de g^k [p] dans [0,p-1] comme g est une racine primitive de p
+donc on peut avoir 
+
+
